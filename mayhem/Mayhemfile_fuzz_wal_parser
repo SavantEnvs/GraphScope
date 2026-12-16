@@ -1,0 +1,11 @@
+project: savantenvs/GraphScope
+target: fuzz_wal_parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wal_parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_wal_parser
+    libfuzzer: true
+    timeout: 10

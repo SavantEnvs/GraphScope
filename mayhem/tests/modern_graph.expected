@@ -1,0 +1,14 @@
+vertex 0 person props=2
+vertex 1 software props=2
+edge 0 knows
+edge 1 created
+person count=4
+  1 name=marko age=29
+  2 name=vadas age=27
+  4 name=josh age=32
+  6 name=peter age=35
+software count=2
+  3 name=lop lang=java
+  5 name=ripple lang=java
+person-knows->person edges=2
+person-created->software edges=4

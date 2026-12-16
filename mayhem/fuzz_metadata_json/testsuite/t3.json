@@ -1,0 +1,1 @@
+{"name":"g","description":"d","schema":{"vertex_types":[{"type_name":"person","properties":[{"property_name":"id","property_type":{"primitive_type":"DT_SIGNED_INT64"}}],"primary_keys":["id"]}],"edge_types":[]},"stored_procedures":[]}

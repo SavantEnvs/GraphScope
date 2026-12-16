@@ -1,0 +1,11 @@
+project: savantenvs/GraphScope
+target: fuzz_bulk_load_csv
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_bulk_load_csv/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_bulk_load_csv
+    libfuzzer: true
+    timeout: 10

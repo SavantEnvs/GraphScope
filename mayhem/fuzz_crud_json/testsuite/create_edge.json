@@ -1,0 +1,1 @@
+[{"src_label":"person","dst_label":"person","edge_label":"knows","src_primary_key_values":[{"name":"id","value":1}],"dst_primary_key_values":[{"name":"id","value":2}],"properties":[{"name":"weight","value":0.5}]}]

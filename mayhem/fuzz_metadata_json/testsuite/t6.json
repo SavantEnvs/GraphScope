@@ -1,0 +1,1 @@
+{"total_vertex_count":2,"total_edge_count":1,"vertex_type_statistics":[{"type_id":0,"type_name":"person","count":2}],"edge_type_statistics":[{"type_id":0,"type_name":"knows","vertex_type_pair_statistics":[{"source_vertex":"person","destination_vertex":"person","count":1}]}]}

@@ -1,0 +1,11 @@
+project: savantenvs/GraphScope
+target: fuzz_metadata_json
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_metadata_json/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_metadata_json
+    libfuzzer: true
+    timeout: 10

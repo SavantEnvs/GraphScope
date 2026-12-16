@@ -1,0 +1,11 @@
+project: savantenvs/GraphScope
+target: fuzz_schema_yaml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_schema_yaml/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_schema_yaml
+    libfuzzer: true
+    timeout: 10

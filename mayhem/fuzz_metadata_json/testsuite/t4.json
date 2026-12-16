@@ -1,0 +1,1 @@
+{"name":"proc","bound_graph":"1","description":"x","params":[],"returns":[],"query":"MATCH (n) RETURN n","type":"cypher","enable":true}
